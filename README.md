@@ -21,7 +21,7 @@ This dataset is used across multiple projects in this repository to explore diff
 ## Projects included:
 
 1. [Restaurant Rating Prediction ✅](rating_prediction/)
-2. Restaurant Rating Classification
+2. [Restaurant Rating Classification ✅](rating_classification/)
 3. Restaurant Recommendation System
 4. Restaurant Success Prediction
 
@@ -31,17 +31,9 @@ restaurant-data-science-projects/
 │
 ├── README.md
 ├── requirements.txt
-├── dataset/
-│   └── Dataset.csv
-│
+├── rating_classification/
 └── rating_prediction/
-    │
-    ├── restaurant_rating_prediction.ipynb
-    ├── README.md
-    │
-    └── images/
-        └── prediction_plot.png
-```
+```    
 
 ## How to Run the Project
 

@@ -3,3 +3,5 @@ numpy
 matplotlib.pyplot
 scikit-learn
 jupyter
+seaborn
+

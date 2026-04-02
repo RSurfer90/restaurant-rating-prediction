@@ -1,0 +1,6 @@
+# Ignore venv environment
+venv/
+.venv/
+# Ignore dataset folder
+data/
+*.csv
